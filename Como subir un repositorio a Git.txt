@@ -1,0 +1,8 @@
+Como subir un repositorio a Git
+
+git init
+git add .
+git commit -m "Primera subida"
+git branch -M main
+git remote add origin "Aqui viene el link del repo de python"
+git push -u origin main
